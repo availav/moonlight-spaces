@@ -18,7 +18,7 @@ export default function HomePage() {
           </div>
           <div className="lg:col-span-4 flex flex-col gap-5">
             <p className="text-sm text-[#635E56] leading-relaxed">
-              Over 20 years of handcrafted furniture manufacturing for discerning interior architects, boutique hospitality houses, and private residences.
+              Over 5+ years of handcrafted furniture manufacturing for discerning interior architects, boutique hospitality houses, and private residences.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <Link
@@ -48,13 +48,13 @@ export default function HomePage() {
           
           <div className="absolute bottom-4 left-4 sm:bottom-6 sm:left-6 bg-[#F7F5F0]/95 backdrop-blur-sm px-4 py-3 border border-[#1C1B19]/10">
             <p className="text-[10px] uppercase tracking-[0.2em] text-[#9A7B4F]">Featured Commission</p>
-            <p className="font-serif text-lg text-[#1C1B19]">Kensington Townhouse · Private Residence</p>
+            <p className="font-serif text-lg text-[#1C1B19]">Sukhdev Vihar · Delhi Residence</p>
           </div>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 mt-8 border-t border-[#1C1B19]/12">
           <div>
-            <p className="font-serif text-2xl sm:text-3xl text-[#1C1B19]">20+ Years</p>
+            <p className="font-serif text-2xl sm:text-3xl text-[#1C1B19]">05+ Years</p>
             <p className="text-xs text-[#635E56] mt-0.5">Bespoke manufacturing heritage</p>
           </div>
           <div>
@@ -90,9 +90,9 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { title: 'Seating & Chairs', cat: 'Chairs', img: IMAGES.chair, count: '4 Designs · In Stock Available' },
-              { title: 'Tailored Sofas', cat: 'Sofas', img: IMAGES.sofa, count: '3 Designs · Custom Proportions' },
-              { title: 'Inlaid Cabinetry', cat: 'Cabinetry', img: IMAGES.cabinet, count: '3 Designs · Specialty Veneers' }
+              { title: 'Seating & Chairs', cat: 'Chairs', img: IMAGES.chair1, count: '4 Designs · In Stock Available' },
+              { title: 'Tailored Sofas', cat: 'Sofas', img: IMAGES.sofa1, count: '3 Designs · Custom Proportions' },
+              { title: 'Inlaid Cabinetry', cat: 'Cabinetry', img: IMAGES.cabinet1, count: '3 Designs · Specialty Veneers' }
             ].map(card => (
               <Link
                 key={card.cat}

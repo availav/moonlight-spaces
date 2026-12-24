@@ -75,21 +75,21 @@ export default function ProjectsPage({ onOpenEnquiry }) {
       </div>
 
       <div className="border-t border-[#1C1B19]/12 pt-8">
-        <p className="text-[11px] uppercase tracking-[0.22em] text-[#635E56] mb-4">Trusted Across Europe’s Finest Interiors</p>
+        <p className="text-[11px] uppercase tracking-[0.22em] text-[#635E56] mb-4">TRUSTED ACROSS INDIA’s FINEST INTERIORS</p>
         <div className="font-serif flex flex-wrap gap-x-6 gap-y-2 text-xl sm:text-2xl text-[#1C1B19]/85">
-          <span>The Arts Club Mayfair</span>
+          <span>Luxury Villas Gurgaon</span>
           <span className="text-[#9A7B4F]">·</span>
-          <span>The Biltmore Hotel</span>
+          <span>Heritage Homes Delhi</span>
           <span className="text-[#9A7B4F]">·</span>
-          <span>Flemings Hotel Mayfair</span>
+          <span>Boutique Hotels Jaipur</span>
           <span className="text-[#9A7B4F]">·</span>
-          <span>Soho House</span>
+          <span>Penthouse Suites Mumbai</span>
           <span className="text-[#9A7B4F]">·</span>
-          <span>The Conduit</span>
+          <span>Private Estates Noida</span>
           <span className="text-[#9A7B4F]">·</span>
-          <span>The Hoxton Paris</span>
-          <span className="text-[#9A7B4F]">·</span>
-          <span>The Sanders Copenhagen</span>
+          <span>Designer Studios Bengaluru</span>
+          {/* <span className="text-[#9A7B4F]">·</span>
+          <span></span> */}
         </div>
       </div>
     </section>

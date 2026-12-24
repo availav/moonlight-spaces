@@ -9,6 +9,7 @@ import ProjectsPage from './pages/ProjectsPage';
 import WorkshopPage from './pages/WorkshopPage';
 import FinishesPage from './pages/FinishesPage';
 import ContactPage from './pages/ContactPage';
+import AboutPage from './pages/AboutPage';
 
 export default function App() {
   const [tradeLoggedIn, setTradeLoggedIn] = useState(false);
@@ -58,6 +59,7 @@ export default function App() {
           <Route path="/workshop" element={<WorkshopPage />} />
           <Route path="/finishes" element={<FinishesPage onOpenEnquiry={openEnquiry} />} />
           <Route path="/contact" element={<ContactPage onShowToast={showToast} />} />
+          <Route path="/about" element={<AboutPage />} />
         </Routes>
       </main>
 

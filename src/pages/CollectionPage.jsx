@@ -5,27 +5,42 @@ import { CATEGORIES, PRODUCTS } from '../data/showroomData';
 
 export default function CollectionPage({ tradeLoggedIn, onOpenTrade, onOpenSpec }) {
   const [searchParams, setSearchParams] = useSearchParams();
-  const initialCat = searchParams.get('category') || 'All';
-  const [selectedCategory, setSelectedCategory] = useState(
-    CATEGORIES.includes(initialCat) ? initialCat : 'All'
-  );
   const [searchQuery, setSearchQuery] = useState('');
 
-  useEffect(() => {
-    const paramCat = searchParams.get('category');
-    if (paramCat && CATEGORIES.includes(paramCat)) {
-      setSelectedCategory(paramCat);
-    }
-  }, [searchParams]);
+  const rawCategory = searchParams.get('category');
+  const selectedCategory =
+    rawCategory && CATEGORIES.includes(rawCategory) ? rawCategory : 'All';
 
   const handleCategoryChange = (cat) => {
-    setSelectedCategory(cat);
+    setSearchQuery('');
     if (cat === 'All') {
-      setSearchParams({});
+      setSearchParams({}, { replace: true });
     } else {
-      setSearchParams({ category: cat });
+      setSearchParams({ category: cat }, { replace: true });
     }
   };
+  // const [searchParams, setSearchParams] = useSearchParams();
+  // const initialCat = searchParams.get('category') || 'All';
+  // const [selectedCategory, setSelectedCategory] = useState(
+  //   CATEGORIES.includes(initialCat) ? initialCat : 'All'
+  // );
+  // const [searchQuery, setSearchQuery] = useState('');
+
+  // // useEffect(() => {
+  // //   const paramCat = searchParams.get('category');
+  // //   if (paramCat && CATEGORIES.includes(paramCat)) {
+  // //     setSelectedCategory(paramCat);
+  // //   }
+  // // }, [searchParams]);
+
+  // const handleCategoryChange = (cat) => {
+  //   setSelectedCategory(cat);
+  //   if (cat === 'All') {
+  //     setSearchParams({});
+  //   } else {
+  //     setSearchParams({ category: cat });
+  //   }
+  // };
 
   const filteredProducts = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -113,9 +128,10 @@ export default function CollectionPage({ tradeLoggedIn, onOpenTrade, onOpenSpec 
           </button>
         </div>
       ) : (
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div key={selectedCategory} className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredProducts.map(p => (
             <article
+            // key={`${selectedCategory}-${p.id}`}
               key={p.id}
               className="group bg-white border border-[#1C1B19]/10 flex flex-col justify-between hover:shadow-lg transition-shadow"
             >
@@ -147,10 +163,10 @@ export default function CollectionPage({ tradeLoggedIn, onOpenTrade, onOpenSpec 
               <div className="px-5 py-3.5 border-t border-[#1C1B19]/10 flex items-center justify-between gap-3">
                 <button
                   type="button"
-                  onClick={() => (tradeLoggedIn ? onOpenSpec(p) : onOpenTrade())}
+                  // onClick={() => (tradeLoggedIn ? onOpenSpec(p) : onOpenTrade())}
                   className="text-xs uppercase tracking-[0.14em] text-[#1C1B19] hover:text-[#9A7B4F] transition-colors font-medium text-left"
                 >
-                  {tradeLoggedIn ? p.tradePrice : 'View Trade Price'}
+                  {tradeLoggedIn ? p.tradePrice : 'View  Price'}
                 </button>
                 <button
                   type="button"

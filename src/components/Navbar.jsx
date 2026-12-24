@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { to: '/projects', label: 'Projects' },
   { to: '/workshop', label: 'Workshop' },
   { to: '/finishes', label: 'Finishes' },
+  { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' }
 ];
 
@@ -101,14 +102,14 @@ export default function Navbar({ tradeLoggedIn, onToggleTrade, onOpenEnquiry }) 
             >
               <Search className="w-4 h-4" />
             </button>
-            <button
+            {/* <button
               type="button"
               onClick={onToggleTrade}
               className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#635E56] hover:text-[#1C1B19] transition-colors"
             >
               {tradeLoggedIn ? <Unlock className="w-3.5 h-3.5 text-[#9A7B4F]" /> : <Lock className="w-3.5 h-3.5" />}
               <span>{tradeLoggedIn ? 'Trade Active' : 'Trade Login'}</span>
-            </button>
+            </button> */}
             <button
               type="button"
               onClick={() => onOpenEnquiry('Bespoke Project Consultation')}
@@ -164,7 +165,7 @@ export default function Navbar({ tradeLoggedIn, onToggleTrade, onOpenEnquiry }) 
           </nav>
 
           <div className="flex flex-col gap-3 pt-6 border-t border-white/15">
-            <button
+            {/* <button
               type="button"
               onClick={() => {
                 setMobileOpen(false);
@@ -173,7 +174,7 @@ export default function Navbar({ tradeLoggedIn, onToggleTrade, onOpenEnquiry }) 
               className="w-full py-3 border border-white/30 text-xs uppercase tracking-[0.18em]"
             >
               {tradeLoggedIn ? 'Trade Active (Sign Out)' : 'Trade Login'}
-            </button>
+            </button> */}
             <button
               type="button"
               onClick={() => {
