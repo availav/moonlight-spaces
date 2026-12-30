@@ -99,10 +99,10 @@ import { Instagram, Facebook, Twitter, Linkedin } from 'lucide-react';
 
 // Yahan client ke real social profile URLs daal dena
 const SOCIAL_LINKS = [
-  { name: 'Instagram', href: 'https://instagram.com/', icon: Instagram },
-  { name: 'Facebook', href: 'https://facebook.com/', icon: Facebook },
-  { name: 'X (Twitter)', href: 'https://x.com/', icon: Twitter },
-  { name: 'LinkedIn', href: 'https://linkedin.com/', icon: Linkedin }
+  { name: 'Instagram', href: 'https://www.instagram.com/moonlight_spaces?evlk=N203cjlwOGIyZXZh', icon: Instagram },
+  { name: 'Facebook', href: 'https://www.facebook.com/people/Moonlight-Spaces/61596620665496/?ref=pl_edit_xav_ig_profile_page&target=1479657208561811', icon: Facebook },
+  // { name: 'X (Twitter)', href: 'https://x.com/', icon: Twitter },
+  // { name: 'LinkedIn', href: 'https://linkedin.com/', icon: Linkedin }
 ];
 
 export default function Footer({ onShowToast }) {
@@ -176,7 +176,7 @@ export default function Footer({ onShowToast }) {
           {/* 4. Newsletter Column */}
           <div className="md:col-span-4">
             <p className="text-[11px] uppercase tracking-[0.2em] text-[#9A7B4F] mb-3">Newsletter Sign-Up</p>
-            <p className="text-xs text-[#F7F5F0]/70 mb-3">Receive seasonal In-Stock updates and workshop dispatches.</p>
+            <p className="text-xs text-[#F7F5F0]/70 mb-3">Stay Inspired. Discover Our Latest Designs, New Collections, Exclusive Updates, and Design Insights.</p>
             <form
               onSubmit={e => {
                 e.preventDefault();
@@ -209,5 +209,6 @@ export default function Footer({ onShowToast }) {
         </div>
       </div>
     </footer>
+    
   );
 }

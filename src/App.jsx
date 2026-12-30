@@ -10,6 +10,9 @@ import WorkshopPage from './pages/WorkshopPage';
 import FinishesPage from './pages/FinishesPage';
 import ContactPage from './pages/ContactPage';
 import AboutPage from './pages/AboutPage';
+import WhatsAppButton from './components/WhatsAppButton';
+import SeasonalEffect from './components/SeasonalEffect';
+
 
 export default function App() {
   const [tradeLoggedIn, setTradeLoggedIn] = useState(false);
@@ -36,6 +39,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F7F5F0] text-[#1C1B19] antialiased selection:bg-[#9A7B4F]/20">
+      <SeasonalEffect />
       <Navbar
         tradeLoggedIn={tradeLoggedIn}
         onToggleTrade={handleToggleTrade}
@@ -64,6 +68,7 @@ export default function App() {
       </main>
 
       <Footer onShowToast={showToast} />
+      <WhatsAppButton />
 
       <QuickSpecModal
         product={specProduct}
@@ -95,6 +100,7 @@ export default function App() {
       {toastMsg && (
         <div className="fixed bottom-5 right-5 z-50 bg-[#1C1B19] text-[#F7F5F0] px-5 py-3.5 text-xs tracking-wide border border-[#9A7B4F]/40 shadow-xl">
           {toastMsg}
+          
         </div>
       )}
     </div>

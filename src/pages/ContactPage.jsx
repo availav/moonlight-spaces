@@ -146,10 +146,10 @@ export default function ContactPage({ onShowToast }) {
           Studio &amp; Trade Enquiries
         </p>
         <h1 className="font-serif text-4xl sm:text-5xl font-normal text-[#1C1B19] mb-5">
-          Discuss Your Commission
+          Let's Create Something Exceptional Together.
         </h1>
         <p className="text-sm text-[#635E56] leading-relaxed mb-8">
-          Whether specifying from our In-Stock collection or commissioning bespoke upholstery and cabinetry, Moonlight Spaces works directly with interior designers, architects, and private clients.
+          Whether you are planning a residential interior, commercial space, bespoke furniture, or a complete turnkey project, Moonlight Spaces brings design, craftsmanship, and precision together to transform your vision into reality.
         </p>
 
         <dl className="space-y-5 text-sm border-t border-[#1C1B19]/12 pt-6">
@@ -240,10 +240,14 @@ export default function ContactPage({ onShowToast }) {
                 name="Enquiry Type"
                 className="w-full px-3.5 py-2.5 border border-[#1C1B19]/20 text-sm bg-white focus:outline-none focus:border-[#1C1B19]"
               >
-                <option>Bespoke Commission</option>
-                <option>In-Stock Availability</option>
-                <option>Trade Account Application</option>
-                <option>Finish Sample Request</option>
+                <option> Interior Design & Execution</option>
+                <option>Modular Kitchen</option>
+                <option> Wardrobes & Storage</option>
+                <option>Custom Furniture</option>
+                <option> Office & Commercial Interiors</option>
+                <option>Residential Interiors</option>
+                <option>Furniture Manufacturing</option>
+                <option>Other Enquiries</option>
               </select>
             </div>
           </div>
@@ -256,7 +260,8 @@ export default function ContactPage({ onShowToast }) {
               name="Project Brief"
               rows={4}
               required
-              placeholder="Share dimensions, target delivery window, or pieces of interest..."
+              placeholder="Tell us about your project, including dimensions, design preferences, material requirements, budget, and expected timeline. Our team will get in touch to discuss your requirements.
+"
               className="w-full px-3.5 py-2.5 border border-[#1C1B19]/20 text-sm focus:outline-none focus:border-[#1C1B19]"
             />
           </div>

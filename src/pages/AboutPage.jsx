@@ -37,12 +37,14 @@ import { IMAGES } from '../data/showroomData';
 const FOUNDER = {
   initials: 'MS',
   name: 'Aniket Gupta',
-  role: ' Director',
-  bio1: 'With over 7+ years of hands-on experience in furniture manufacturing and interior design, the founder of Moonlight Spaces combines practical production knowledge with a strong eye for functional, timeless spaces.',
-  bio2: 'Proficient in technical planning and AutoCAD detailing, every project is guided from initial concept and layout to material selection and final execution—ensuring every piece is built with precision, durability, and lasting comfort.',
+  role: 'Co-Founder',
+  bio1: 'Aniket Kumar brings over 7 years of hands-on experience in furniture manufacturing and interior design, combining practical production knowledge with a refined understanding of functional, timeless spaces.',
+  bio2: 'As the Co-Founder & Director of Moonlight Spaces, he combines creative vision with technical expertise to deliver thoughtfully designed and expertly crafted interior and furniture solutions.',
+  bio3: 'Proficient in technical planning and AutoCAD detailing, he guides every project from the initial concept and space planning through material selection and final execution, ensuring every piece is built with precision, durability, and lasting comfort.',
+
   highlights: [
-    { label: 'Focus', value: 'Bespoke Interiors & Craft' },
-    { label: 'Location', value: 'Greater Noida, UP' }
+    { label: 'Focus', value: 'Interior Design, Furniture Engineering & Manufacturing' },
+    { label: 'Location', value: 'Greater Noida, Uttar Pradesh, India' }
   ]
 };
 export default function AboutPage() {
@@ -216,7 +218,7 @@ export default function AboutPage() {
             Leadership
           </p>
           <h2 className="font-serif text-3xl sm:text-5xl font-normal text-[#1C1B19]">
-            Meet the Director
+            Meet the Co-Founder
           </h2>
         </div>
 
@@ -224,7 +226,7 @@ export default function AboutPage() {
           {/* Left Side: Medium Portrait Slot */}
           <div className="md:col-span-5 lg:col-span-4">
             <div className="aspect-[4/5] max-w-xs mx-auto md:max-w-none bg-[#EFECE4] border border-[#1C1B19]/10 overflow-hidden flex items-center justify-center">
-              {/* Photo lagane ke liye is <span> ko <img src="/images/founder.jpg" alt={FOUNDER.name} className="w-full h-full object-cover" /> se replace kar dena */}
+              
               {/* <span className="font-serif text-5xl tracking-[0.14em] text-[#9A7B4F]/80">
                 {FOUNDER.initials}
               </span> */}
@@ -245,6 +247,9 @@ export default function AboutPage() {
             </p>
             <p className="text-sm text-[#635E56] leading-relaxed mb-8 max-w-2xl">
               {FOUNDER.bio2}
+            </p>
+             <p className="text-sm text-[#635E56] leading-relaxed mb-8 max-w-2xl">
+              {FOUNDER.bio3}
             </p>
 
             <div className="grid grid-cols-2 gap-6 pt-6 border-t border-[#1C1B19]/12 max-w-md">
