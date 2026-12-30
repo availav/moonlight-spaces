@@ -97,7 +97,7 @@ export default function CollectionPage({ tradeLoggedIn, onOpenTrade, onOpenSpec 
         })}
       </div>
 
-      <div className="flex items-center justify-between mb-6">
+      {/* <div className="flex items-center justify-between mb-6">
         <p className="text-xs uppercase tracking-[0.16em] text-[#635E56]">
           Showing {filteredProducts.length} {filteredProducts.length === 1 ? 'piece' : 'pieces'}
         </p>
@@ -110,7 +110,7 @@ export default function CollectionPage({ tradeLoggedIn, onOpenTrade, onOpenSpec 
             Unlock Trade Pricing →
           </button>
         )}
-      </div>
+      </div> */}
 
       {filteredProducts.length === 0 ? (
         <div className="py-16 text-center border border-[#1C1B19]/12 bg-white/70">
